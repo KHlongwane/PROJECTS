@@ -1,0 +1,20 @@
+Lab Summary
+In this lab, I was tasked with practicing database administration tasks in a cloud environment using MySQL on an EC2 Command Host. The objective was to demonstrate the ability to create, modify, and delete relational databases and tables.    
+
+What I was supposed to do
+Connect to the EC2 Command Host using Session Manager.
+Access the MySQL client and authenticate with the provided root credentials.
+Create a new database called world.
+Create a country table with multiple fields and fix a schema error (Conitinent → Continent).
+Create an additional city table with two columns as a challenge task.
+Drop (delete) both tables and finally remove the world database.
+
+How I did it
+Used AWS Management Console to locate and connect to the Command Host instance.
+Ran Linux commands to set up the environment (sudo su, cd /home/ec2-user/).
+Connected to MySQL using:
+mysql -u root --password='re:St@rt!9'
+Executed SQL queries such as SHOW DATABASES;, CREATE DATABASE, CREATE TABLE, ALTER TABLE, and DROP DATABASE to manage resources.
+Verified changes at each step using SHOW TABLES; and SHOW COLUMNS;.
+
+By completing these steps, I successfully created, altered, and deleted databases and tables in MySQL, reinforcing my understanding of relational database operations in an AWS-hosted environment.
